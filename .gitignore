@@ -1,0 +1,5 @@
+/weather.db
+/weather.db-*
+/scheduler.log
+/test/weather_test.db
+/test/weather_test.db-*
